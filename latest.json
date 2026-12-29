@@ -1,8 +1,8 @@
 {
   "product": "BlueBack",
-  "version": "0.6.0",
-  "package": "BlueBack-0.6.0-win-x64.zip",
-  "sha256": "F50D7B1DFF2EA3DF2C9FEFEADE1A8FE23BD6F83BCED86FC04C44F828DEFDE749",
-  "notesZh": "• 自动记住设备、回连间隔和暂停状态。\n• 在设置中调整设备优先级，选择登录时启动或只轮换在线设备。\n• 可暂停 15 分钟、30 分钟或 1 小时，到时自动恢复。",
-  "notesEn": "• Keep devices, retry interval and pause state between sessions.\n• Set device order, start at sign-in or cycle only through connected devices.\n• Pause for 15, 30 or 60 minutes and resume automatically."
+  "version": "0.6.1",
+  "package": "BlueBack-0.6.1-win-x64.zip",
+  "sha256": "14F9B0A4B335316F8FE50DE7755BD21349151D64ECC5BD612BD3308E938288D7",
+  "notesZh": "• 在「设置」中选择关闭窗口时直接退出或收至托盘。\r\n• 主页移除了「立即收至托盘」按钮，设备列表可显示更多设备。",
+  "notesEn": "• Choose what happens when you close the window in Settings.\r\n• The Devices page has more room for headphones after removing the separate Hide to tray button."
 }
