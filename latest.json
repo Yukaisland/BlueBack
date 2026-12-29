@@ -1,8 +1,8 @@
 {
   "product": "BlueBack",
-  "version": "0.5.1",
-  "package": "BlueBack-0.5.1-win-x64.zip",
-  "sha256": "447E86174F8DD72CEB33A6FD3A01534B5416320616EF49186FD47884B70D0A97",
-  "notesZh": "• 打开主窗口后，托盘图标仍然保留。\r\n• 全新解压后默认从 GitHub 检查更新，无需填写地址。\r\n• 可恢复默认更新源，已有自定义地址和关闭选项会保留。",
-  "notesEn": "• The tray icon stays visible when you open the window.\r\n• Fresh copies check GitHub for updates by default.\r\n• Restore the default source or keep your existing settings."
+  "version": "0.6.0",
+  "package": "BlueBack-0.6.0-win-x64.zip",
+  "sha256": "F50D7B1DFF2EA3DF2C9FEFEADE1A8FE23BD6F83BCED86FC04C44F828DEFDE749",
+  "notesZh": "• 自动记住设备、回连间隔和暂停状态。\n• 在设置中调整设备优先级，选择登录时启动或只轮换在线设备。\n• 可暂停 15 分钟、30 分钟或 1 小时，到时自动恢复。",
+  "notesEn": "• Keep devices, retry interval and pause state between sessions.\n• Set device order, start at sign-in or cycle only through connected devices.\n• Pause for 15, 30 or 60 minutes and resume automatically."
 }

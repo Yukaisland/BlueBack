@@ -1,80 +1,69 @@
 # BlueBack
 
-**Windows 11 x64 · 0.5.1 Beta · 简体中文 / English**
+**Windows 11 x64 · 0.6.0 Beta · 简体中文 / English**
 
-戴着耳机走远后，BlueBack 可以在你回来时尝试重新连接。也可以用快捷键在几副耳机间切换。
+戴耳机走远后，BlueBack 会按你设置的顺序尝试回连。也可以用快捷键切换耳机。
 
-BlueBack retries the connection when your Bluetooth headphones go out of range. You can also switch between selected devices with a keyboard shortcut.
+BlueBack retries connections to your Bluetooth headphones in your preferred order. Switch between devices with a shortcut.
 
-**[下载便携版 · Download BlueBack 0.5.1 (ZIP)](https://raw.githubusercontent.com/Yukaisland/BlueBack/main/BlueBack-0.5.1-win-x64.zip)**  
+**[下载便携版 · Download BlueBack 0.6.0 (ZIP)](https://raw.githubusercontent.com/Yukaisland/BlueBack/main/BlueBack-0.6.0-win-x64.zip)**
+
 [中文使用说明](#中文使用说明) · [English guide](#english-guide)
 
 ## 中文使用说明
 
-1. 完整解压上方 ZIP 到可写的本地文件夹，运行 `BlueBack.exe`。从旧版升级时，先从托盘退出旧版，保留原文件夹。
-2. 先在 Windows 中配对耳机并确认能播放。按 **F5** 刷新，打开目标设备右侧开关，点 **开始回连**。建议先用 30 秒间隔。
-3. 打开主窗口时，耳机图标会留在系统托盘。左键点击图标可呼出窗口，右键可完全退出。选 **立即收至托盘** 可以隐藏主窗口。默认点 × 会退出，可改为收至托盘。完全退出后需重新选择设备并开启回连。便携版不会添加登录启动项。
+完整解压到可写的本地文件夹，运行 `BlueBack.exe`。先在 Windows 中配对耳机并确认能播放。首次使用时，按 **F5** 刷新并勾选耳机，点 **开始回连**。建议先用 30 秒间隔。之后重开会恢复所选设备、重试间隔、设备图标、回连开关和定时暂停状态。
 
-| 操作 | 效果 |
-| --- | --- |
-| 点击设备旁的 **切换** | 将已连接设备设为 Windows 默认播放输出。设备离线时只提示无法切换。 |
-| **Ctrl + Alt + S** | 轮换已选设备，可能尝试连接离线设备。暂停回连时仍可使用。 |
-| **Ctrl + Alt + B** | 呼出主窗口。两组快捷键都能在窗口底部修改或停用。 |
+### 0.6.0 的设置
 
-### 接收后续更新
+- **登录时自动启动**　按需开启。程序为当前 Windows 用户创建一个登录快捷方式，登录后在托盘运行。如发现可识别的旧版入口，会先备份再切换到当前版本。关闭时备份并移除本版入口。请保留程序文件夹。
+- **回连优先级**　默认先试最近使用的设备。选择「按列表顺序」可从第一台开始。拖动名称或用上下箭头调整顺序。已有蓝牙播放设备在线时，自动重试会等待。
+- **快捷键只切换已连接设备**　默认关闭，延续原有轮换方式。开启后快捷键和托盘轮换都会跳过离线设备。直接点击离线设备旁的「切换」始终只提示无法切换。
+- **定时暂停回连**　在设置页或托盘菜单选择 15 分钟、30 分钟或 1 小时。可提前恢复。普通暂停会一直保持到手动开启。暂停期间仍能手动切换。
 
-**0.5.1 全新解压后默认每天从 GitHub 检查更新，无需填写地址。** 在 **关于与更新 → 版本与更新** 可关闭 **每天自动检查**，也可以点 **恢复默认 → 保存** 重新使用 GitHub。升级时会保留已保存的自定义地址和关闭选项。
+### 常用操作
 
-**从 0.5.0 升级**　已配置下方地址的用户可直接点 **检查更新**。如果更新源为空，请先在 **更新源** 粘贴下方地址并保存，或直接下载上方 ZIP。
+- **Ctrl + Alt + S** 轮换已选设备。默认可能请求连接离线设备。**Ctrl + Alt + B** 打开窗口。两组快捷键均可在设备页更改或停用。
+- 切换会改变 Windows 默认播放输出。断开或切换时声音可能转到外放。使用手机或开会前建议暂停回连。
+- 左键点击托盘图标打开窗口。默认点 × 退出，可改为收至托盘。右键托盘菜单可完全退出。
+- 每天自动检查 GitHub，也可以在「关于与更新」中手动检查或停用。发现新版后点「下载新版」才会下载、校验并解压到独立文件夹。打开文件夹，从托盘退出旧版，再运行新版。启用过登录启动的用户，请在新版设置中确认启动入口已指向新版。
+- 0.5.1 的便携版没有保存设备勾选。第一次升级请重新选择。0.6.0 起，使用内置下载功能可将已保存的回连设置带到新版。若更新源为空，可在「关于与更新」中恢复默认并保存。
+- 配置保存在程序旁，仅在本机使用。分享时只发原始 ZIP。重新配对后如果设备标识改变，请从设置移除失效项并重新勾选。可在「意见反馈」复制或导出说明，不会自动上传。
 
-```text
-https://raw.githubusercontent.com/Yukaisland/BlueBack/main/latest.json
-```
-
-看到新版提示后，点 **下载新版** 才会下载、校验并解压到独立文件夹。点 **打开文件夹**，从托盘退出旧版，再运行新的 `BlueBack.exe`。语言、快捷键和关闭偏好会随新版保留。
-
-### 测试注意事项
-
-- 本版面向经典蓝牙播放设备。回连效果取决于耳机和驱动。已有蓝牙播放设备在线时，自动重试会等待。纯 LE Audio 设备和专用 USB 接收器暂不在测试范围内。
-- 断开或切换时声音可能转到外放，请先暂停播放并调低音量。使用手机或开会前可暂停回连。
-- 此测试版未签名。如安全策略阻止运行，请保留防护并停止操作。
-- **关于与更新 → 意见反馈** 可以复制或导出反馈。建议记录耳机型号、回来后等待的时间及实际出声设备。程序不会自动提交反馈。分享前请移除个人信息及设备地址。
+适用于 Windows 11 x64 的经典蓝牙播放设备。自动回连取决于耳机和驱动，不保证特定时间内恢复。纯 LE Audio 和专用 USB 接收器暂不在测试范围内。此测试版未签名，若安全策略阻止运行，请保留防护并停止操作。
 
 ## English guide
 
-1. Extract the ZIP to a writable local folder and run `BlueBack.exe`. Choose **EN** in the title bar. If upgrading, quit the old app from the tray and keep its folder.
-2. Pair your headphones in Windows and check playback. Press **F5**, select your headphones and choose **Start reconnect**. Try the 30-second interval first.
-3. The tray icon stays available while the window is open. Click it to show the window or right-click to quit. Choose **Hide to tray** to hide the window. The close button quits by default. You can change this in the main window. After a full exit, select your devices and start reconnect again. This portable build does not add a login item.
+Extract the ZIP to a writable local folder and start `BlueBack.exe`. Choose **EN** in the title bar. Pair your headphones in Windows and confirm they can play audio. Press **F5**, select devices and choose **Start reconnect**. Try a 30-second interval. BlueBack remembers your selection, retry interval, icons, reconnect state and pause deadline.
 
-| Action | Result |
-| --- | --- |
-| **Switch** beside a device | Sets a connected device as the Windows default output. An offline device shows a warning without a connection attempt. |
-| **Ctrl + Alt + S** | Cycles through selected devices and may try to connect an offline one, even while automatic reconnect is paused. |
-| **Ctrl + Alt + B** | Shows the app. Both shortcuts can be changed or disabled in the main window. |
+### Settings in 0.6.0
 
-### Get future updates
+- **Start at sign-in** creates a tray shortcut for this Windows account. Enabling it backs up and replaces a recognized older shortcut. Turning it off backs up and removes the current shortcut. Keep the app folder in place.
+- **Reconnect priority** defaults to the last device used. Choose **In list order** to start at the top. Drag a name or use the arrows. Automatic retries wait while any Bluetooth playback device is online.
+- **Switch only between connected devices** makes the shortcut and tray skip offline devices. It is off by default. Clicking **Switch** beside an offline device always shows a warning without requesting a connection.
+- **Pause reconnect** for 15, 30 or 60 minutes in Settings or the tray. Resume early if needed. A regular pause lasts until you restart reconnect manually. Manual switching still works while paused.
 
-**Fresh copies of 0.5.1 check GitHub daily by default.** Open **About & updates** to turn off **Check daily**. To return from a custom or blank source, choose **Restore default** and **Save**. The updater preserves your saved source and daily check preference.
+### Everyday use
 
-**Upgrading from 0.5.0** — Choose **Check now** if you already use the address below. Otherwise, paste it into **Update source** and choose **Save**, or download the ZIP above.
+- **Ctrl + Alt + S** cycles through selected devices and may try to connect them by default. **Ctrl + Alt + B** opens the window. Edit or disable either shortcut on the Devices page.
+- Switching changes the Windows default playback device. Sound may move to speakers. Pause reconnect before using your phone or joining a call.
+- Click the tray icon to open the window. Closing quits by default. Select **Hide to tray** to keep BlueBack running. Right-click the tray icon to quit.
+- Check GitHub automatically once a day or choose **Check now** under **About & updates**. You can turn off daily checks. Choose **Download** to verify and extract the update into a new folder. Open the folder, quit the old version, then start the new one. If you start at sign-in, check the switch in the new version.
+- Select devices once after upgrading from the portable 0.5.1 build. Starting in 0.6.0, the in-app downloader copies saved reconnect preferences. If your update source is blank, restore the default and save.
+- Preferences stay in your app folder. Share only the original ZIP. If re-pairing changes an identifier, remove the missing entry and select the device again. Feedback can be copied or exported and is never sent automatically.
+
+Windows 11 x64 with Bluetooth Classic audio. Timing and compatibility depend on the headset and driver. LE Audio-only devices and dedicated USB receivers are outside the current test scope. This beta is unsigned. Keep your protections enabled and stop if a security policy blocks it.
+
+## 更新地址与校验 · Update source and checksum
 
 ```text
 https://raw.githubusercontent.com/Yukaisland/BlueBack/main/latest.json
 ```
 
-Choose **Download** to verify and extract a new build into a separate folder. Choose **Open folder**, quit the old app from the tray and run the new `BlueBack.exe`. Your language, shortcuts and close preference carry over.
-
-### Testing notes
-
-- This beta targets Bluetooth Classic audio. Reconnection depends on your headset and driver. Retries wait while a Bluetooth playback device is online. LE Audio-only devices and dedicated USB receivers are outside this test.
-- Pause playback and lower the volume before testing. Sound may move to the speakers. Pause reconnect before calls or when using your phone.
-- This beta is unsigned. If Windows or your organization blocks it, stop and leave security protections on.
-- In **About & updates → Feedback**, copy or export your notes. Include the headset model, time to reconnect and where audio played. Feedback is shared manually. Remove personal details and hardware addresses before sharing.
-
-### ZIP 校验值 · SHA-256
+ZIP SHA-256
 
 ```text
-447E86174F8DD72CEB33A6FD3A01534B5416320616EF49186FD47884B70D0A97
+F50D7B1DFF2EA3DF2C9FEFEADE1A8FE23BD6F83BCED86FC04C44F828DEFDE749
 ```
 
-[上一版 · Previous build 0.5.0 (ZIP)](https://raw.githubusercontent.com/Yukaisland/BlueBack/main/BlueBack-0.5.0-win-x64.zip)
+[0.5.1 ZIP](https://raw.githubusercontent.com/Yukaisland/BlueBack/main/BlueBack-0.5.1-win-x64.zip) · [0.5.0 ZIP](https://raw.githubusercontent.com/Yukaisland/BlueBack/main/BlueBack-0.5.0-win-x64.zip)
