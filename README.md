@@ -1,19 +1,19 @@
 # BlueBack
 
-**Windows 11 x64 · 0.5.0 Beta · 简体中文 / English**
+**Windows 11 x64 · 0.5.1 Beta · 简体中文 / English**
 
 戴着耳机走远后，BlueBack 可以在你回来时尝试重新连接。也可以用快捷键在几副耳机间切换。
 
 BlueBack retries the connection when your Bluetooth headphones go out of range. You can also switch between selected devices with a keyboard shortcut.
 
-**[下载便携版 · Download BlueBack 0.5.0 (ZIP)](https://raw.githubusercontent.com/Yukaisland/BlueBack/main/BlueBack-0.5.0-win-x64.zip)**  
+**[下载便携版 · Download BlueBack 0.5.1 (ZIP)](https://raw.githubusercontent.com/Yukaisland/BlueBack/main/BlueBack-0.5.1-win-x64.zip)**  
 [中文使用说明](#中文使用说明) · [English guide](#english-guide)
 
 ## 中文使用说明
 
 1. 完整解压上方 ZIP 到可写的本地文件夹，运行 `BlueBack.exe`。从旧版升级时，先从托盘退出旧版，保留原文件夹。
 2. 先在 Windows 中配对耳机并确认能播放。按 **F5** 刷新，打开目标设备右侧开关，点 **开始回连**。建议先用 30 秒间隔。
-3. 选择 **立即收至托盘** 让程序在后台运行。默认点 × 会退出，可改为收至托盘。完全退出后需重新选择设备并开启回连。便携版不会添加登录启动项。
+3. 打开主窗口时，耳机图标会留在系统托盘。左键点击图标可呼出窗口，右键可完全退出。选 **立即收至托盘** 可以隐藏主窗口。默认点 × 会退出，可改为收至托盘。完全退出后需重新选择设备并开启回连。便携版不会添加登录启动项。
 
 | 操作 | 效果 |
 | --- | --- |
@@ -23,13 +23,15 @@ BlueBack retries the connection when your Bluetooth headphones go out of range. 
 
 ### 接收后续更新
 
-打开 **关于与更新 → 版本与更新**，在 **更新源** 粘贴下方整行地址并点 **保存**。
+**0.5.1 全新解压后默认每天从 GitHub 检查更新，无需填写地址。** 在 **关于与更新 → 版本与更新** 可关闭 **每天自动检查**，也可以点 **恢复默认 → 保存** 重新使用 GitHub。升级时会保留已保存的自定义地址和关闭选项。
+
+**从 0.5.0 升级**　已配置下方地址的用户可直接点 **检查更新**。如果更新源为空，请先在 **更新源** 粘贴下方地址并保存，或直接下载上方 ZIP。
 
 ```text
 https://raw.githubusercontent.com/Yukaisland/BlueBack/main/latest.json
 ```
 
-默认没有预填地址。保存后，可点 **检查更新** 或保留 **每天自动检查**。看到新版提示后，点 **下载新版** 才会下载、校验并解压到独立文件夹。点 **打开文件夹**，从托盘退出旧版，再运行新的 `BlueBack.exe`。语言、快捷键和关闭偏好会随新版保留。
+看到新版提示后，点 **下载新版** 才会下载、校验并解压到独立文件夹。点 **打开文件夹**，从托盘退出旧版，再运行新的 `BlueBack.exe`。语言、快捷键和关闭偏好会随新版保留。
 
 ### 测试注意事项
 
@@ -42,7 +44,7 @@ https://raw.githubusercontent.com/Yukaisland/BlueBack/main/latest.json
 
 1. Extract the ZIP to a writable local folder and run `BlueBack.exe`. Choose **EN** in the title bar. If upgrading, quit the old app from the tray and keep its folder.
 2. Pair your headphones in Windows and check playback. Press **F5**, select your headphones and choose **Start reconnect**. Try the 30-second interval first.
-3. Choose **Hide to tray** to keep BlueBack running. The close button quits by default. You can change this in the main window. After a full exit, select your devices and start reconnect again. This portable build does not add a login item.
+3. The tray icon stays available while the window is open. Click it to show the window or right-click to quit. Choose **Hide to tray** to hide the window. The close button quits by default. You can change this in the main window. After a full exit, select your devices and start reconnect again. This portable build does not add a login item.
 
 | Action | Result |
 | --- | --- |
@@ -52,13 +54,15 @@ https://raw.githubusercontent.com/Yukaisland/BlueBack/main/latest.json
 
 ### Get future updates
 
-Open **About & updates**, paste the following line into **Update source** and choose **Save**.
+**Fresh copies of 0.5.1 check GitHub daily by default.** Open **About & updates** to turn off **Check daily**. To return from a custom or blank source, choose **Restore default** and **Save**. The updater preserves your saved source and daily check preference.
+
+**Upgrading from 0.5.0** — Choose **Check now** if you already use the address below. Otherwise, paste it into **Update source** and choose **Save**, or download the ZIP above.
 
 ```text
 https://raw.githubusercontent.com/Yukaisland/BlueBack/main/latest.json
 ```
 
-The source starts blank. Once configured, you can check manually or leave **Check daily** on. Choose **Download** to verify and extract a new build into a separate folder. Choose **Open folder**, quit the old app from the tray and run the new `BlueBack.exe`. Your language, shortcuts and close preference carry over.
+Choose **Download** to verify and extract a new build into a separate folder. Choose **Open folder**, quit the old app from the tray and run the new `BlueBack.exe`. Your language, shortcuts and close preference carry over.
 
 ### Testing notes
 
@@ -70,5 +74,7 @@ The source starts blank. Once configured, you can check manually or leave **Chec
 ### ZIP 校验值 · SHA-256
 
 ```text
-D5C7AFEC668E6577A7F8C27640CAB1C9C78FC2C72720950E475425D905FC8549
+447E86174F8DD72CEB33A6FD3A01534B5416320616EF49186FD47884B70D0A97
 ```
+
+[上一版 · Previous build 0.5.0 (ZIP)](https://raw.githubusercontent.com/Yukaisland/BlueBack/main/BlueBack-0.5.0-win-x64.zip)

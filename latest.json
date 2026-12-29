@@ -1,8 +1,8 @@
 {
   "product": "BlueBack",
-  "version": "0.5.0",
-  "package": "BlueBack-0.5.0-win-x64.zip",
-  "sha256": "D5C7AFEC668E6577A7F8C27640CAB1C9C78FC2C72720950E475425D905FC8549",
-  "notesZh": "• 支持简体中文和英文，自动记住语言选择。\r\n• 新增每日检查、手动更新、双语版本说明和下载校验。\r\n• 独立保存新版，保留个人偏好。\r\n• 反馈可复制或导出，不会自动上传。",
-  "notesEn": "• Switch between English and Simplified Chinese.\r\n• Check daily or on demand and review release notes.\r\n• Keep your preferences and the previous app.\r\n• Copy or export feedback locally."
+  "version": "0.5.1",
+  "package": "BlueBack-0.5.1-win-x64.zip",
+  "sha256": "447E86174F8DD72CEB33A6FD3A01534B5416320616EF49186FD47884B70D0A97",
+  "notesZh": "• 打开主窗口后，托盘图标仍然保留。\r\n• 全新解压后默认从 GitHub 检查更新，无需填写地址。\r\n• 可恢复默认更新源，已有自定义地址和关闭选项会保留。",
+  "notesEn": "• The tray icon stays visible when you open the window.\r\n• Fresh copies check GitHub for updates by default.\r\n• Restore the default source or keep your existing settings."
 }
